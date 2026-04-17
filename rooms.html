@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Аренда квартир посуточно</title>
+    <style>
+        /* По умолчанию скрываем мобильную версию */
+        .mobile-only {
+            display: none;
+        }
+        
+        /* Если экран 768px и меньше (телефоны/планшеты) — скрываем десктоп, показываем мобильную версию */
+        @media (max-width: 768px) {
+            .desktop-only {
+                display: none;
+            }
+            .mobile-only {
+                display: block;
+            }
+        }
+        
+        /* Общие стили */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        
+        .widget {
+            margin-bottom: 30px;
+        }
+        
+        /* Для мобильных — чуть меньше отступы */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Найдите квартиру на сутки</h1>
+        
+        <!-- ========== ДЕСКТОПНАЯ ВЕРСИЯ (только для компьютеров) ========== -->
+        <div class="desktop-only">
+            <!-- Web: ФОРМА ПОИСКА -->
+            <div class="widget">
+                <div id="hr-widget"></div>
+    <script type="module" src="https://homereserve.ru/widget.js"></script>
+    <script type="module">
+        window.homereserve.initWidgetSearch({"token":"mU0ytmZbCg"})
+    </script>
+            </div>
+            
+            <!-- Web: СПИСОК ОБЪЕКТОВ -->
+            <div class="widget">
+                <div id="hr-widget"></div>
+    <script type="module" src="https://homereserve.ru/widget.js"></script>
+    <script type="module">
+        window.homereserve.initWidgetList({"token":"mU0ytmZbCg"})
+    </script>
+            </div>
+        </div>
+        
+        <!-- ========== МОБИЛЬНАЯ ВЕРСИЯ (только для телефонов) ========== -->
+        <div class="mobile-only">
+            <!-- Mobile: ФОРМА ПОИСКА -->
+            <div class="widget">
+                <div id="hr-widget"></div>
+    <script type="module" src="https://homereserve.ru/widget.js"></script>
+    <script type="module">
+        window.homereserve.initWidgetSearch({"token":"mU0ytmZbCg"})
+    </script>
+            </div>
+            
+            <!-- Mobile: СПИСОК ОБЪЕКТОВ -->
+            <div class="widget">
+                <div id="hr-widget"></div>
+    <script type="module" src="https://homereserve.ru/widget.js"></script>
+    <script type="module">
+        window.homereserve.initWidgetList({"token":"mU0ytmZbCg"})
+    </script>
+            </div>
+        </div>
+        
+        <!-- Контакты (можно добавить) -->
+        <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; color: #666;">
+            <p>По всем вопросам: +7 (XXX) XXX-XX-XX | email@example.com</p>
+        </div>
+    </div>
+</body>
+</html>
